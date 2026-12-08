@@ -805,8 +805,8 @@ struct nvram_pair router_defaults[] = {
 #endif
 
 #if defined(CONFIG_RALINK_MT7621) || (defined(CONFIG_RALINK_MT7620) && !defined(BOARD_N14U))
-#if defined(USE_MT7615_AP) || (USE_MT7915_AP) // hwnat is disabled by default
-	{ "hw_nat_mode", "2" },
+#if defined(USE_MT7615_AP) || (USE_MT7915_AP) // K2P: enable TCP+UDP+WiFi offload (vendor default was 2)
+	{ "hw_nat_mode", "4" },
 #else
 	{ "hw_nat_mode", "4" },
 #endif
